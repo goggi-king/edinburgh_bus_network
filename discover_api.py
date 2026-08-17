@@ -1,5 +1,4 @@
 import os
-import json
 import requests
  
 API_KEY = os.environ["BUS_API_KEY"]
@@ -10,19 +9,19 @@ HEADERS = {
     "Ocp-Apim-Subscription-Key": API_KEY
 }
  
-# This is the stop we already know works
 ATCO_CODE = "6200206875"
  
+# First get the live events
 url = f"{BASE_URL}/stops/StopEvents"
  
 response = requests.get(
     url,
     headers=HEADERS,
     params={"atcoCode": ATCO_CODE},
-    timeout=30,
+    timeout=30
 )
  
-print("Status:", response.status_code)
+print("StopEvents status:", response.status_code)
  
 if response.status_code != 200:
     print(response.text)
@@ -30,26 +29,46 @@ if response.status_code != 200:
  
 data = response.json()
  
-print("\nTop-level fields:")
-print(list(data.keys()) if isinstance(data, dict) else type(data).__name__)
+events = data.get("events", [])
  
-if isinstance(data, dict):
-    events = data.get("events", [])
+print("Events found:", len(events))
  
-    print("\nNumber of events:", len(events))
+# Show the journeys we discovered
+for event in events:
+    journey = event.get("journey", {})
  
-    if events:
-        print("\nFirst event:")
-        print(json.dumps(events[0], indent=2, ensure_ascii=False))
+    print(
+        event.get("publicservicename"),
+        "|",
+        event.get("destination"),
+        "|",
+        journey.get("id"),
+        "| visit",
+        event.get("visitnumber")
+    )
  
-# Save a copy of the response so we can inspect it
-os.makedirs("data", exist_ok=True)
+# Test likely journey endpoint patterns
+journey_id = events[0]["journey"]["id"]
  
-with open(
-    "data/sample_stop_events.json",
-    "w",
-    encoding="utf-8"
-) as f:
-    json.dump(data, f, indent=2, ensure_ascii=False)
+test_urls = [
+    f"{BASE_URL}/journeys/{journey_id}",
+    f"{BASE_URL}/journey/{journey_id}",
+    f"{BASE_URL}/VehicleJourneys/{journey_id}",
+    f"{BASE_URL}/vehiclejourneys/{journey_id}"
+]
  
-print("\nSaved: data/sample_stop_events.json")
+for test_url in test_urls:
+ 
+    print("\nTesting:", test_url)
+ 
+    r = requests.get(
+        test_url,
+        headers=HEADERS,
+        timeout=30
+    )
+ 
+    print("Status:", r.status_code)
+ 
+    if r.status_code == 200:
+        print(r.text[:2000])
+ 
