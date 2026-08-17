@@ -1,0 +1,868 @@
+{
+  "time": "2026-08-17T10:43:22Z",
+  "atcocode": "6200206875",
+  "smscode": "36242687",
+  "name": "Leith Street",
+  "events": [
+    {
+      "operator": "LOTH",
+      "publicservicename": "5",
+      "destination": "The Jewel",
+      "journey": {
+        "id": "2308_7902",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24687115:LOC",
+        "block": "681",
+        "start": "2026-08-17T09:51:00Z"
+      },
+      "visitnumber": 34,
+      "schedulearrivaltime": "10:31",
+      "scheduledeparturetime": "10:31",
+      "status": "delayed",
+      "notation": [
+        "low floor access"
+      ],
+      "arrivaltime": null,
+      "departuretime": 408
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "45",
+      "destination": "Kings Road",
+      "journey": {
+        "id": "2308_7108",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24686610:LOC",
+        "block": "843",
+        "start": "2026-08-17T09:42:00Z"
+      },
+      "visitnumber": 48,
+      "schedulearrivaltime": "10:33",
+      "scheduledeparturetime": "10:33",
+      "status": "delayed",
+      "arrivaltime": null,
+      "departuretime": 81
+    },
+    {
+      "operator": "BRDS",
+      "publicservicename": "X62",
+      "destination": "Edinburgh",
+      "journey": {
+        "id": "2311_22",
+        "ticketmachinecode": "",
+        "block": "15",
+        "start": "2026-08-17T08:35:00Z"
+      },
+      "visitnumber": 90,
+      "schedulearrivaltime": "10:37",
+      "scheduledeparturetime": "10:37",
+      "status": "delayed",
+      "arrivaltime": 288,
+      "departuretime": 288
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "1",
+      "destination": "Seafield",
+      "journey": {
+        "id": "2308_222",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24701482:LOC",
+        "block": "4",
+        "start": "2026-08-17T09:46:00Z"
+      },
+      "visitnumber": 41,
+      "schedulearrivaltime": "10:38",
+      "scheduledeparturetime": "10:38",
+      "notation": [
+        "low floor access"
+      ],
+      "arrivaltime": 0,
+      "departuretime": 0
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "34",
+      "destination": "Ocean Terminal",
+      "journey": {
+        "id": "2308_5889",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24680032:LOC",
+        "block": "464",
+        "start": "2026-08-17T09:47:00Z"
+      },
+      "visitnumber": 36,
+      "schedulearrivaltime": "10:42",
+      "scheduledeparturetime": "10:42",
+      "notation": [
+        "low floor access"
+      ],
+      "arrivaltime": null,
+      "departuretime": 19
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "19",
+      "destination": "Eastfield",
+      "journey": {
+        "id": "2308_9878",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24686933:LOC",
+        "block": "725",
+        "start": "2026-08-17T10:07:00Z"
+      },
+      "visitnumber": 29,
+      "schedulearrivaltime": "10:43",
+      "scheduledeparturetime": "10:43",
+      "status": "delayed",
+      "arrivaltime": null,
+      "departuretime": 1093
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "5",
+      "destination": "The Jewel",
+      "journey": {
+        "id": "2308_7904",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24687068:LOC",
+        "block": "687",
+        "start": "2026-08-17T10:06:00Z"
+      },
+      "visitnumber": 34,
+      "schedulearrivaltime": "10:46",
+      "scheduledeparturetime": "10:46",
+      "notation": [
+        "low floor access"
+      ],
+      "arrivaltime": null,
+      "departuretime": 431
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "4",
+      "destination": "Queen Margaret",
+      "journey": {
+        "id": "2308_6540",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24687227:LOC",
+        "block": "666",
+        "start": "2026-08-17T10:02:00Z"
+      },
+      "visitnumber": 38,
+      "schedulearrivaltime": "10:50",
+      "scheduledeparturetime": "10:50",
+      "arrivaltime": null,
+      "departuretime": 359
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "1",
+      "destination": "Seafield",
+      "journey": {
+        "id": "2308_224",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24701480:LOC",
+        "block": "9",
+        "start": "2026-08-17T10:01:00Z"
+      },
+      "visitnumber": 41,
+      "schedulearrivaltime": "10:53",
+      "scheduledeparturetime": "10:53",
+      "arrivaltime": null,
+      "departuretime": 466
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "19",
+      "destination": "Eastfield",
+      "journey": {
+        "id": "2308_9881",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24686929:LOC",
+        "block": "727",
+        "start": "2026-08-17T10:22:00Z"
+      },
+      "visitnumber": 29,
+      "schedulearrivaltime": "10:58",
+      "scheduledeparturetime": "10:58",
+      "notation": [
+        "low floor access"
+      ],
+      "arrivaltime": null,
+      "departuretime": 605
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "5",
+      "destination": "The Jewel",
+      "journey": {
+        "id": "2308_7908",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24687096:LOC",
+        "block": "682",
+        "start": "2026-08-17T10:21:00Z"
+      },
+      "visitnumber": 34,
+      "schedulearrivaltime": "11:01",
+      "scheduledeparturetime": "11:01",
+      "arrivaltime": null,
+      "departuretime": 919
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "34",
+      "destination": "Ocean Terminal",
+      "journey": {
+        "id": "2308_5892",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24680078:LOC",
+        "block": "466",
+        "start": "2026-08-17T10:07:00Z"
+      },
+      "visitnumber": 36,
+      "schedulearrivaltime": "11:02",
+      "scheduledeparturetime": "11:02",
+      "arrivaltime": null,
+      "departuretime": 985
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "45",
+      "destination": "Kings Road",
+      "journey": {
+        "id": "2308_7110",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24686611:LOC",
+        "block": "844",
+        "start": "2026-08-17T10:12:00Z"
+      },
+      "visitnumber": 48,
+      "schedulearrivaltime": "11:03",
+      "scheduledeparturetime": "11:03",
+      "notation": [
+        "low floor access"
+      ],
+      "arrivaltime": null,
+      "departuretime": "11:06"
+    },
+    {
+      "operator": "BRDS",
+      "publicservicename": "X62",
+      "destination": "Edinburgh",
+      "journey": {
+        "id": "2311_24",
+        "ticketmachinecode": "",
+        "block": "16",
+        "start": "2026-08-17T09:05:00Z"
+      },
+      "visitnumber": 90,
+      "schedulearrivaltime": "11:07",
+      "scheduledeparturetime": "11:07",
+      "arrivaltime": "11:09",
+      "departuretime": "11:09"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "1",
+      "destination": "Seafield",
+      "journey": {
+        "id": "2308_226",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24701483:LOC",
+        "block": "3",
+        "start": "2026-08-17T10:16:00Z"
+      },
+      "visitnumber": 41,
+      "schedulearrivaltime": "11:08",
+      "scheduledeparturetime": "11:08",
+      "arrivaltime": null,
+      "departuretime": "11:08"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "4",
+      "destination": "Queen Margaret",
+      "journey": {
+        "id": "2308_6544",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24687185:LOC",
+        "block": "667",
+        "start": "2026-08-17T10:22:00Z"
+      },
+      "visitnumber": 38,
+      "schedulearrivaltime": "11:10",
+      "scheduledeparturetime": "11:10",
+      "arrivaltime": null,
+      "departuretime": "11:11"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "19",
+      "destination": "Eastfield",
+      "journey": {
+        "id": "2308_9884",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24686934:LOC",
+        "block": "724",
+        "start": "2026-08-17T10:37:00Z"
+      },
+      "visitnumber": 29,
+      "schedulearrivaltime": "11:13",
+      "scheduledeparturetime": "11:13",
+      "notation": [
+        "low floor access"
+      ],
+      "arrivaltime": null,
+      "departuretime": "11:11"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "5",
+      "destination": "The Jewel",
+      "journey": {
+        "id": "2308_7910",
+        "ticketmachinecode": "",
+        "block": "689",
+        "start": "2026-08-17T10:36:00Z"
+      },
+      "visitnumber": 34,
+      "schedulearrivaltime": "11:16",
+      "scheduledeparturetime": "11:16",
+      "arrivaltime": null,
+      "departuretime": null
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "34",
+      "destination": "Ocean Terminal",
+      "journey": {
+        "id": "2308_5894",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24680030:LOC",
+        "block": "468",
+        "start": "2026-08-17T10:27:00Z"
+      },
+      "visitnumber": 36,
+      "schedulearrivaltime": "11:22",
+      "scheduledeparturetime": "11:22",
+      "arrivaltime": null,
+      "departuretime": "11:21"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "1",
+      "destination": "Seafield",
+      "journey": {
+        "id": "2308_229",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24701476:LOC",
+        "block": "5",
+        "start": "2026-08-17T10:31:00Z"
+      },
+      "visitnumber": 41,
+      "schedulearrivaltime": "11:23",
+      "scheduledeparturetime": "11:23",
+      "arrivaltime": null,
+      "departuretime": "11:24"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "19",
+      "destination": "Eastfield",
+      "journey": {
+        "id": "2308_9886",
+        "ticketmachinecode": "",
+        "block": "728",
+        "start": "2026-08-17T10:52:00Z"
+      },
+      "visitnumber": 29,
+      "schedulearrivaltime": "11:28",
+      "scheduledeparturetime": "11:28",
+      "arrivaltime": null,
+      "departuretime": null
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "4",
+      "destination": "Queen Margaret",
+      "journey": {
+        "id": "2308_6545",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24687162:LOC",
+        "block": "661",
+        "start": "2026-08-17T10:42:00Z"
+      },
+      "visitnumber": 38,
+      "schedulearrivaltime": "11:30",
+      "scheduledeparturetime": "11:30",
+      "arrivaltime": null,
+      "departuretime": "11:26"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "5",
+      "destination": "The Jewel",
+      "journey": {
+        "id": "2308_7914",
+        "ticketmachinecode": "",
+        "block": "690",
+        "start": "2026-08-17T10:51:00Z"
+      },
+      "visitnumber": 34,
+      "schedulearrivaltime": "11:31",
+      "scheduledeparturetime": "11:31",
+      "arrivaltime": null,
+      "departuretime": null
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "45",
+      "destination": "Kings Road",
+      "journey": {
+        "id": "2308_7113",
+        "ticketmachinecode": "",
+        "block": "845",
+        "start": "2026-08-17T10:42:00Z"
+      },
+      "visitnumber": 48,
+      "schedulearrivaltime": "11:33",
+      "scheduledeparturetime": "11:33",
+      "arrivaltime": null,
+      "departuretime": null
+    },
+    {
+      "operator": "BRDS",
+      "publicservicename": "X62",
+      "destination": "Edinburgh",
+      "journey": {
+        "id": "2311_27",
+        "ticketmachinecode": "",
+        "block": "17",
+        "start": "2026-08-17T09:35:00Z"
+      },
+      "visitnumber": 90,
+      "schedulearrivaltime": "11:37",
+      "scheduledeparturetime": "11:37",
+      "arrivaltime": null,
+      "departuretime": null
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "1",
+      "destination": "Seafield",
+      "journey": {
+        "id": "2308_232",
+        "ticketmachinecode": "",
+        "block": "11",
+        "start": "2026-08-17T10:46:00Z"
+      },
+      "visitnumber": 41,
+      "schedulearrivaltime": "11:38",
+      "scheduledeparturetime": "11:38",
+      "arrivaltime": null,
+      "departuretime": null
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "34",
+      "destination": "Ocean Terminal",
+      "journey": {
+        "id": "2308_5897",
+        "ticketmachinecode": "",
+        "block": "461",
+        "start": "2026-08-17T10:47:00Z"
+      },
+      "visitnumber": 36,
+      "schedulearrivaltime": "11:42",
+      "scheduledeparturetime": "11:42",
+      "arrivaltime": null,
+      "departuretime": null
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "19",
+      "destination": "Eastfield",
+      "journey": {
+        "id": "2308_9889",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24686927:LOC",
+        "block": "730",
+        "start": "2026-08-17T11:07:00Z"
+      },
+      "visitnumber": 29,
+      "schedulearrivaltime": "11:43",
+      "scheduledeparturetime": "11:43",
+      "notation": [
+        "low floor access"
+      ],
+      "arrivaltime": null,
+      "departuretime": "11:42"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "5",
+      "destination": "The Jewel",
+      "journey": {
+        "id": "2308_7916",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24687075:LOC",
+        "block": "683",
+        "start": "2026-08-17T11:06:00Z"
+      },
+      "visitnumber": 34,
+      "schedulearrivaltime": "11:46",
+      "scheduledeparturetime": "11:46",
+      "notation": [
+        "low floor access"
+      ],
+      "arrivaltime": null,
+      "departuretime": "11:47"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "4",
+      "destination": "Queen Margaret",
+      "journey": {
+        "id": "2308_6548",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24687192:LOC",
+        "block": "668",
+        "start": "2026-08-17T11:02:00Z"
+      },
+      "visitnumber": 38,
+      "schedulearrivaltime": "11:50",
+      "scheduledeparturetime": "11:50",
+      "notation": [
+        "low floor access"
+      ],
+      "arrivaltime": null,
+      "departuretime": "11:49"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "1",
+      "destination": "Seafield",
+      "journey": {
+        "id": "2308_233",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24701474:LOC",
+        "block": "1",
+        "start": "2026-08-17T11:01:00Z"
+      },
+      "visitnumber": 41,
+      "schedulearrivaltime": "11:53",
+      "scheduledeparturetime": "11:53",
+      "notation": [
+        "low floor access"
+      ],
+      "arrivaltime": null,
+      "departuretime": "11:49"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "19",
+      "destination": "Eastfield",
+      "journey": {
+        "id": "2308_9892",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24686921:LOC",
+        "block": "726",
+        "start": "2026-08-17T11:22:00Z"
+      },
+      "visitnumber": 29,
+      "schedulearrivaltime": "11:58",
+      "scheduledeparturetime": "11:58",
+      "notation": [
+        "low floor access"
+      ],
+      "arrivaltime": null,
+      "departuretime": "11:56"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "5",
+      "destination": "The Jewel",
+      "journey": {
+        "id": "2308_7919",
+        "ticketmachinecode": "",
+        "block": "691",
+        "start": "2026-08-17T11:21:00Z"
+      },
+      "visitnumber": 34,
+      "schedulearrivaltime": "12:01",
+      "scheduledeparturetime": "12:01",
+      "arrivaltime": null,
+      "departuretime": null
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "45",
+      "destination": "Kings Road",
+      "journey": {
+        "id": "2308_7115",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24686606:LOC",
+        "block": "846",
+        "start": "2026-08-17T11:12:00Z"
+      },
+      "visitnumber": 48,
+      "schedulearrivaltime": "12:03",
+      "scheduledeparturetime": "12:03",
+      "arrivaltime": null,
+      "departuretime": "12:04"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "34",
+      "destination": "Ocean Terminal",
+      "journey": {
+        "id": "2308_5900",
+        "ticketmachinecode": "",
+        "block": "467",
+        "start": "2026-08-17T11:10:00Z"
+      },
+      "visitnumber": 36,
+      "schedulearrivaltime": "12:05",
+      "scheduledeparturetime": "12:05",
+      "arrivaltime": null,
+      "departuretime": null
+    },
+    {
+      "operator": "BRDS",
+      "publicservicename": "X62",
+      "destination": "Edinburgh",
+      "journey": {
+        "id": "2311_29",
+        "ticketmachinecode": "",
+        "block": "18",
+        "start": "2026-08-17T10:05:00Z"
+      },
+      "visitnumber": 90,
+      "schedulearrivaltime": "12:07",
+      "scheduledeparturetime": "12:07",
+      "arrivaltime": null,
+      "departuretime": null
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "1",
+      "destination": "Seafield",
+      "journey": {
+        "id": "2308_236",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24701470:LOC",
+        "block": "12",
+        "start": "2026-08-17T11:16:00Z"
+      },
+      "visitnumber": 41,
+      "schedulearrivaltime": "12:08",
+      "scheduledeparturetime": "12:08",
+      "arrivaltime": null,
+      "departuretime": "12:04"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "4",
+      "destination": "Queen Margaret",
+      "journey": {
+        "id": "2308_6550",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24687241:LOC",
+        "block": "662",
+        "start": "2026-08-17T11:22:00Z"
+      },
+      "visitnumber": 38,
+      "schedulearrivaltime": "12:10",
+      "scheduledeparturetime": "12:10",
+      "notation": [
+        "low floor access"
+      ],
+      "arrivaltime": null,
+      "departuretime": "12:06"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "19",
+      "destination": "Eastfield",
+      "journey": {
+        "id": "2308_9895",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24686919:LOC",
+        "block": "723",
+        "start": "2026-08-17T11:37:00Z"
+      },
+      "visitnumber": 29,
+      "schedulearrivaltime": "12:13",
+      "scheduledeparturetime": "12:13",
+      "arrivaltime": null,
+      "departuretime": "12:11"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "5",
+      "destination": "The Jewel",
+      "journey": {
+        "id": "2308_7921",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24687050:LOC",
+        "block": "686",
+        "start": "2026-08-17T11:36:00Z"
+      },
+      "visitnumber": 34,
+      "schedulearrivaltime": "12:16",
+      "scheduledeparturetime": "12:16",
+      "arrivaltime": null,
+      "departuretime": "12:16"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "1",
+      "destination": "Seafield",
+      "journey": {
+        "id": "2308_239",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24701466:LOC",
+        "block": "7",
+        "start": "2026-08-17T11:31:00Z"
+      },
+      "visitnumber": 41,
+      "schedulearrivaltime": "12:23",
+      "scheduledeparturetime": "12:23",
+      "arrivaltime": null,
+      "departuretime": "12:22"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "34",
+      "destination": "Ocean Terminal",
+      "journey": {
+        "id": "2308_5902",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24680035:LOC",
+        "block": "463",
+        "start": "2026-08-17T11:30:00Z"
+      },
+      "visitnumber": 36,
+      "schedulearrivaltime": "12:25",
+      "scheduledeparturetime": "12:25",
+      "arrivaltime": null,
+      "departuretime": "12:24"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "19",
+      "destination": "Eastfield",
+      "journey": {
+        "id": "2308_9898",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24686928:LOC",
+        "block": "731",
+        "start": "2026-08-17T11:52:00Z"
+      },
+      "visitnumber": 29,
+      "schedulearrivaltime": "12:28",
+      "scheduledeparturetime": "12:28",
+      "arrivaltime": null,
+      "departuretime": "12:24"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "4",
+      "destination": "Queen Margaret",
+      "journey": {
+        "id": "2308_6554",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24687200:LOC",
+        "block": "669",
+        "start": "2026-08-17T11:42:00Z"
+      },
+      "visitnumber": 38,
+      "schedulearrivaltime": "12:30",
+      "scheduledeparturetime": "12:30",
+      "arrivaltime": null,
+      "departuretime": "12:26"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "5",
+      "destination": "The Jewel",
+      "journey": {
+        "id": "2308_7925",
+        "ticketmachinecode": "",
+        "externalid": "Lothian-RTIS:VehicleJourney::24687056:LOC",
+        "block": "684",
+        "start": "2026-08-17T11:51:00Z"
+      },
+      "visitnumber": 34,
+      "schedulearrivaltime": "12:31",
+      "scheduledeparturetime": "12:31",
+      "arrivaltime": null,
+      "departuretime": "12:31"
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "45",
+      "destination": "Kings Road",
+      "journey": {
+        "id": "2308_7118",
+        "ticketmachinecode": "",
+        "block": "847",
+        "start": "2026-08-17T11:42:00Z"
+      },
+      "visitnumber": 48,
+      "schedulearrivaltime": "12:33",
+      "scheduledeparturetime": "12:33",
+      "arrivaltime": null,
+      "departuretime": null
+    },
+    {
+      "operator": "BRDS",
+      "publicservicename": "X62",
+      "destination": "Edinburgh",
+      "journey": {
+        "id": "2311_32",
+        "ticketmachinecode": "",
+        "block": "19",
+        "start": "2026-08-17T10:35:00Z"
+      },
+      "visitnumber": 90,
+      "schedulearrivaltime": "12:37",
+      "scheduledeparturetime": "12:37",
+      "arrivaltime": null,
+      "departuretime": null
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "1",
+      "destination": "Seafield",
+      "journey": {
+        "id": "2308_242",
+        "ticketmachinecode": "",
+        "block": "2",
+        "start": "2026-08-17T11:46:00Z"
+      },
+      "visitnumber": 41,
+      "schedulearrivaltime": "12:39",
+      "scheduledeparturetime": "12:39",
+      "arrivaltime": null,
+      "departuretime": null
+    },
+    {
+      "operator": "LOTH",
+      "publicservicename": "19",
+      "destination": "Eastfield",
+      "journey": {
+        "id": "2308_9901",
+        "ticketmachinecode": "",
+        "block": "729",
+        "start": "2026-08-17T12:07:00Z"
+      },
+      "visitnumber": 29,
+      "schedulearrivaltime": "12:43",
+      "scheduledeparturetime": "12:43",
+      "arrivaltime": null,
+      "departuretime": null
+    }
+  ]
+}
